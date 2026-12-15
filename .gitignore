@@ -1,0 +1,14 @@
+# .NET build output
+bin/
+obj/
+
+# Rider / JetBrains user-specific files
+.idea/**/workspace.xml
+.idea/**/usage.statistics.xml
+.idea/**/shelf/
+
+# LibreOffice lock files
+.~lock.*#
+
+# OS files
+.DS_Store
